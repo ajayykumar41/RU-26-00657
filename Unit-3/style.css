@@ -1,0 +1,66 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #e6eef7;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Flexbox to center the card on the page */
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+/* CSS Box Model: margin, padding, border */
+.student-card {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border: 2px solid #2563eb;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    max-width: 550px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover Effect */
+.student-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.student-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #2563eb;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.student-details h2 {
+    margin-top: 0;
+    color: #1e3a8a;
+}
+
+.student-details p {
+    margin: 6px 0;
+    color: #333333;
+    font-size: 14px;
+}
+
+/* Media Query for Mobile Screens */
+@media (max-width: 600px) {
+    .student-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .student-photo {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
